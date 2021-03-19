@@ -6,7 +6,7 @@ With Security Access Hijack, a man-in-the-middle (MITM) attack is performed on b
 The attacker doesn't know how to calculate the key, however the attacker can intercept communications between the ECU and the tester.
 In the following picture, you can see the attack in sequence:
 
-![security hijack](img/security_hijack.png)
+![security hijack sequence diagram](img/security_hijack.png)
 
 The attacker uses the tester to receive the key, but then disconnects the tester once the ECU gives a positive reply to the supplied key.
 Then, the attacker is in full control of the session.
