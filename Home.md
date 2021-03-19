@@ -4,7 +4,7 @@ Welcome to the Wiki for the CANBadger firmware
 
 ## Flashing The Firmware
 
-To flash the newest firmware on your CANBadger, checkout the [Flashing](Flashing) article.
+To flash the newest firmware on your CANBadger, check out the [Flashing](Flashing) article.
 
 
 ## Check Out The GUI
