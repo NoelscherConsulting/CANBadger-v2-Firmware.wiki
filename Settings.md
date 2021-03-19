@@ -11,4 +11,11 @@ On startup, the CANBadger will search for valid settings according to the follow
 
 ![Settings Decicions](img/SettingsCB.png)
 
+When an SD is inserted, the CANBadger will check if there is a settings filename stored in EEPROM.
+If a filename is found in the EEPROM, it will try to load settings from it.
+If no filename is found in EEPROM, the CANBadger will look for the default filename on the SD.
+```
+The default filename for the settings is canbadger_settings.txt
+```
+
 
