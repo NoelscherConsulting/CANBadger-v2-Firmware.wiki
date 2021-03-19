@@ -18,4 +18,7 @@ If no filename is found in EEPROM, the CANBadger will look for the default filen
 The default filename for the settings is canbadger_settings.txt
 ```
 
+If there is no SD or the previous methods fail, the CANBadger will look for valid settings in the EEPROM.
+When no valid settings are found anywhere, the CANBadger will start with default settings.
+
 
