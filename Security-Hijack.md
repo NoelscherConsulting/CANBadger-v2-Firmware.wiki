@@ -12,3 +12,4 @@ The attacker uses the tester to receive the key, but then disconnects the tester
 Then, the attacker is in full control of the session.
 It follows that attackers don't need to have knowledge of the seed/key algorithms in order to perform advanced attacks.
 
+It was initially demonstrated with UDS, however the CANBadger has implementations for UDS, TP2.0 and KWP.
