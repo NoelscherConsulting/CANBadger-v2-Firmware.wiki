@@ -20,8 +20,11 @@ This article will focus on flashing the firmware via FTDI.
 Connect to the CANBadger via USB.
 The FTDI port is located on the bottom of the CANBadger, beneath the SD-slot.
 ```
-**Important:** Toactivate the flash mode, do stuff while plugging in the cable.
+Important: To activate the flash mode, connect the PINs Buttons 3 and Buttons 5 when plugging in the USB cable as shown below.
 ```
+
+![FLashMode](img/connect_flashmode.jpeg)
+
 
 Start FlashMagic and open the firmwares .hex file. Setup everything as shown in the image below.  
 The CANBadger will show up as a COM-port in Windows. Use the Device Manager to determine the COM-Port number of your CANBadger and enter it in FlashMagic.
