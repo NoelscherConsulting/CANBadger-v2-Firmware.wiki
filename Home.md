@@ -24,3 +24,5 @@ To explore the features and learn about some details of the firmware, read the f
 ## Hadware Documentation
 
 For details on the CANBadgers hardware, visit the [Hardware](Hardware) article.
+
+![Sample Pic](imt/cb_pic1.jpg)
