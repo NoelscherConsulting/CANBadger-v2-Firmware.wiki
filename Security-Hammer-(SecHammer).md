@@ -5,11 +5,11 @@ This method has been tested on several systems using different protocols and we 
 
 In theory, this is how Security Access works:
 
--Tester requests a seed for a specific Security Access level.
--Server generates a random seed and sends it to the tester. It also calculates and stores the correct reply.
--Tester applies the secret algorithm and key to the seed, and sends back the reply.
--Server compares the received result with the calculated one. 
--If reply matches, tester is granted the Security Access. If it doesn't, a counter for failed attempts is increased. If this counter reaches a specific number of failed attempts (usually 3) the Server will enter a lockdown state for an ammount of time (typically 10 minutes) where no further Security Access challenges can be performed. This mechanism prevents an attacker from bruteforcing.
+* Tester requests a seed for a specific Security Access level.
+* Server generates a random seed and sends it to the tester. It also calculates and stores the correct reply.
+* Tester applies the secret algorithm and key to the seed, and sends back the reply.
+* Server compares the received result with the calculated one. 
+* If reply matches, tester is granted the Security Access. If it doesn't, a counter for failed attempts is increased. If this counter reaches a specific number of failed attempts (usually 3) the Server will enter a lockdown state for an ammount of time (typically 10 minutes) where no further Security Access challenges can be performed. This mechanism prevents an attacker from bruteforcing.
 
 The above makes sense, but what happens when the coders take the above literally?
 
@@ -17,9 +17,9 @@ Since the lockdown state is only entered when a specific number of wrong attempt
 
 Let's see how this works:
 
--Step 1: Tester requests a seed for a specific Security Access level.
--Step 2: Server generates a random seed and sends it to the tester. It also calculates and stores the correct reply.
--Step 3: Repeat Step 1
+* Step 1: Tester requests a seed for a specific Security Access level.
+* Step 2: Server generates a random seed and sends it to the tester. It also calculates and stores the correct reply.
+* Step 3: Repeat Step 1
 
 Since no wrong authentication attempts are registered as the tester never replied to the challenge, new Seeds are being generated and provided (if the device is vulnerable).
 
