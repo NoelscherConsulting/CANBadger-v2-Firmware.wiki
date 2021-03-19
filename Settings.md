@@ -21,4 +21,8 @@ The default filename for the settings is canbadger_settings.txt
 If there is no SD or the previous methods fail, the CANBadger will look for valid settings in the EEPROM.
 When no valid settings are found anywhere, the CANBadger will start with default settings.
 
+## Change The Settings
+When running the CANBadger with a SD card, simply changing the canbadger_settings.txt on the SD card will allow you to provide custok settings for your CANBadger.  
+Using the CANBadger with the [CANBadger Server GUI](https://github.com/NoelscherConsulting/CANBadger-v2-Server/) allows for quick access to the CAN interface settings and allows you to choose between different settings files on your SD.
+
 
