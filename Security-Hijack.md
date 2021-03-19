@@ -10,4 +10,5 @@ In the following picture, you can see the attack in sequence:
 
 The attacker uses the tester to receive the key, but then disconnects the tester once the ECU gives a positive reply to the supplied key.
 Then, the attacker is in full control of the session.
+It follows that attackers don't need to have knowledge of the seed/key algorithms in order to perform advanced attacks.
 
