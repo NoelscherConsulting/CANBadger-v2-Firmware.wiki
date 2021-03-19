@@ -16,6 +16,7 @@ Check out the [repository](https://github.com/NoelscherConsulting/CANBadger-v2-S
 
 To explore the features and learn about some details of the firmware, read the following articles.  
 
+* the CANBadger features two distinct [modes](Modes), Standalone and Ethernet mode.
 * learn about the standalone menus by starting with the article on the [main menu](Main-Menu).
 
 ## Hadware Documentation
