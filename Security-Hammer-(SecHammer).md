@@ -23,4 +23,4 @@ Let's see how this works:
 
 Since no wrong authentication attempts are registered as the tester never replied to the challenge, new Seeds are being generated and provided (if the device is vulnerable).
 
-This allows to, depending on the protocol and speed, obtain a high amount of seeds relatively fast. In our benchmarks, we have an average of 35 seeds per second on UDS, 15 seeds per second on KWP2K using TP2.0 and 32 seeds per second on KWP2K over CAN.
+This allows to, depending on the protocol and speed, obtaining a high amount of seeds relatively fast. In our benchmarks, we have an average of 35 seeds per second on UDS, 15 seeds per second on KWP2K using TP2.0 and 32 seeds per second on KWP2K over CAN.
