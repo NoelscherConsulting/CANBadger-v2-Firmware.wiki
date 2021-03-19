@@ -1,1 +1,1 @@
-Visit us on our [website](https://noelscher.com/).
+Visit our website for more information, [customized automotive security hardware or trainings](https://noelscher.com/).
