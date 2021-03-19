@@ -10,7 +10,7 @@ To flash the newest firmware on your CANBadger, checkout the [Flashing](Flashing
 ## Check Out The GUI
 
 The CANBadger can be used over Ethernet with the CANBadger GUI.
-Check out the [repository](https://bitbucket.org/noelscherconsulting/canbadger-server/src/master/) and the [wiki](https://bitbucket.org/noelscherconsulting/canbadger-server/wiki/Home).
+Check out the [repository](https://github.com/NoelscherConsulting/CANBadger-v2-Server/) and the [wiki](https://github.com/NoelscherConsulting/CANBadger-v2-Server/wiki).
 
 ## Features
 
