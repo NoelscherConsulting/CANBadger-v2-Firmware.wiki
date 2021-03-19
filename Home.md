@@ -16,7 +16,7 @@ Check out the [repository](https://bitbucket.org/noelscherconsulting/canbadger-s
 
 To explore the features and learn about some details of the firmware, read the following articles.  
 
-Comming soon!!
+* learn about the standalone menus by starting with the article on the [main menu](Main Menu).
 
 ## Hadware Documentation
 
