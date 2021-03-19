@@ -1,4 +1,4 @@
-# The CANBadgers Modes
+# The CANBadger's Modes
 
 The CANBadger can run in two different modes, Standalone and Ethernet.
 
