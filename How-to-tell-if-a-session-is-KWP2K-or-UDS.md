@@ -4,4 +4,4 @@ A quick and easy way to differentiate them is by the accepted Diagnostics Sessio
 
 A device running a KWP2K server will most likely accept Session levels that are above 0x80, the most common being 0x81.
 
-If you are unsure of what kind of server your DUT (Device Under Test), either scan or try to start a diagnostics session that is default for the specific protocol.
+If you are unsure of what kind of Diagnostics Service is your DUT (Device Under Test) hosting, either scan or try to start a diagnostics session that is default for the specific protocol.
