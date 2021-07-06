@@ -32,3 +32,13 @@ The CANBadger will show up as a COM-port in Windows. Use the Device Manager to d
 ![FlashMagic Setup](img/flashmagic_cb_config.png)
 
 Press "Start" to flash the firmware onto the CANBadger. When the process is complete, FlashMagic will show "Finished" status in the lower left status bar.
+
+## Reset the Settings
+Your CANBadger can store various settings in multiple locations (see [Settings](https://github.com/NoelscherConsulting/CANBadger-v2-Firmware/wiki/Settings))
+
+Just to be sure that you're getting the right default settings, please format your MicroSD card to FAT32 and place a file called "RESET_SETTINGS.txt" in its top level directory. 
+
+Plug the SD card into your CANBadger and power it up. You should see the LED flashing three times.
+Once it does that, power down the CANBadger, remove the SD card and confirm that the file you created previously is now gone.
+
+If it is, you have successfully reset your CANBadger and you can continue using it normally from now on.
